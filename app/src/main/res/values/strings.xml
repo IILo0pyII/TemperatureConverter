@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">TemperatureConverter</string>
+    <string name="convert">Convert</string>
+    <string name="fahrenheit">Fahrenheit:</string>
+</resources>
